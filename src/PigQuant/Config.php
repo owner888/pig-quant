@@ -85,16 +85,6 @@ final class Config
         return $config;
     }
 
-    /** Write the defaults the person has not set, so the settings file shows what there is to change. */
-    public static function writeDefaults(?Settings $settings): void
-    {
-        if ($settings === null || is_array($settings->get('quant'))) {
-            return;
-        }
-
-        $settings->set('quant', self::DEFAULTS);
-    }
-
     /** @param array<string, mixed> $config */
     public static function engine(array $config): Engine
     {

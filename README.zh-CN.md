@@ -18,7 +18,7 @@ pig install git:github.com/owner888/pig-quant
 /quant start
 ```
 
-第一次会话会把默认配置写进 pig 设置的 `quant` 块（见下）；除非 `quant.autostart` 为 true，引擎不会自己启动。
+默认配置在内存中使用，不会修改 pig 的设置。需要自定义时，编辑下方示例中的 `quant` 设置块；除非 `quant.autostart` 为 true，引擎不会自己启动。
 
 ## 它做什么
 

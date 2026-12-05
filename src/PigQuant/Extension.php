@@ -31,8 +31,7 @@ final class Extension
         $hub = new Hub($pig);
 
         $pig->on('session_start', static function ($event, ExtensionContext $ctx) use ($pig, $hub): void {
-            Config::writeDefaults($pig->getSettings());
-
+            // Defaults are configuration values, not a reason to rewrite pig's settings file.
             $config = Config::load($pig->getSettings());
 
             if ($config['autostart'] === true) {

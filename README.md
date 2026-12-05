@@ -18,7 +18,7 @@ Then, in pig:
 /quant start
 ```
 
-The first session writes the defaults to pig's settings under `quant` (see below); the engine does not start on its own unless `quant.autostart` is true.
+Defaults are used in memory without modifying pig's settings. To customize them, edit the `quant` settings block shown below. The engine does not start on its own unless `quant.autostart` is true.
 
 ## What it does
 

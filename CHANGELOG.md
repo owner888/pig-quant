@@ -8,6 +8,7 @@ have entries (`### New Features`, `### Added`, `### Changed`, `### Fixed`). Note
 
 ### Changed
 
+- Read pig's detached settings snapshot and apply the existing quant defaults in memory; do not write the host's settings at session start. Existing user `quant` settings and paper-wallet persistence are unchanged.
 - Use upstream-compatible command registration options; requires the matching pig checkout after 2.0.67.
 
 ## [0.7.0] - 2026-11-05
