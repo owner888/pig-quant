@@ -69,10 +69,7 @@ final class Extension
         // -------------------------------------------------------------------------
         // Slash command: /quant
         // -------------------------------------------------------------------------
-        $pig->registerCommand(
-            name: 'quant',
-            description: 'Dry-run trading: /quant status | start | stop | trades | buy <symbol> [quote] | sell <symbol> | reset | backtest <symbol[,symbol…]> <interval> <from> [to] [fast=9 slow=21 …] | sweep <symbol[,…]> <interval> <from> [to] fast=10..30:5 slow=30..100:10 | funding <symbol> <from> [to] | funding watch start|stop|status | spread start|stop|status|report [days]',
-            handler: static function (string $args, ExtensionContext $ctx) use ($hub, $pig): void {
+        $pig->registerCommand('quant', ['description' => 'Dry-run trading: /quant status | start | stop | trades | buy <symbol> [quote] | sell <symbol> | reset | backtest <symbol[,symbol…]> <interval> <from> [to] [fast=9 slow=21 …] | sweep <symbol[,…]> <interval> <from> [to] fast=10..30:5 slow=30..100:10 | funding <symbol> <from> [to] | funding watch start|stop|status | spread start|stop|status|report [days]', 'handler' => static function (string $args, ExtensionContext $ctx) use ($hub, $pig): void {
                 $parts = preg_split('/\s+/', trim($args), 3, PREG_SPLIT_NO_EMPTY) ?: [];
                 $sub = strtolower($parts[0] ?? 'status');
 
@@ -183,8 +180,7 @@ final class Extension
                 } catch (Throwable $error) {
                     $ctx->ui->notify('❌ quant: ' . $error->getMessage(), 'error');
                 }
-            },
-        );
+            }]);
 
         // -------------------------------------------------------------------------
         // Tools

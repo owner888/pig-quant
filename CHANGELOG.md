@@ -4,6 +4,12 @@ What changed, newest first, in pig's format: `## [x.y.z] - YYYY-MM-DD`, then onl
 have entries (`### New Features`, `### Added`, `### Changed`, `### Fixed`). Notes under
 `## Unreleased` belong to no version yet; the version itself lives in the git tag.
 
+## Unreleased
+
+### Changed
+
+- Use upstream-compatible command registration options; requires the matching pig checkout after 2.0.67.
+
 ## [0.7.0] - 2026-11-05
 
 ### Added

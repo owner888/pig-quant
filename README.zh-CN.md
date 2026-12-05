@@ -10,6 +10,8 @@
 pig install git:github.com/owner888/pig-quant
 ```
 
+本工作区需要 pig 2.0.67 之后的上游注册选项 API。
+
 然后在 pig 里：
 
 ```

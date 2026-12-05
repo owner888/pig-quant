@@ -10,6 +10,8 @@ Dry-run crypto trading in pure PHP, inside the pig coding agent: live Binance ca
 pig install git:github.com/owner888/pig-quant
 ```
 
+This checkout requires pig's upstream registration-options API (after 2.0.67).
+
 Then, in pig:
 
 ```
