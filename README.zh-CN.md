@@ -10,7 +10,7 @@
 pig install git:github.com/owner888/pig-quant
 ```
 
-本工作区需要 pig 2.0.67 之后的上游注册选项 API。
+需要 pig 2.0.68 或更新版本的上游注册选项与独立设置快照 API。
 
 然后在 pig 里：
 
